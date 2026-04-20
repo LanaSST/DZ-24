@@ -1,0 +1,4 @@
+cmake_minimum_required(VERSION 3.22.0)
+project(MyProject)
+
+add_executable(MyProject extended_array.h manual_tests.h Source24.1.cpp)
